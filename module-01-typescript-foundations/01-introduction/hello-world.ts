@@ -1,3 +1,7 @@
 console.log ('Hello World')
 console.log ('Thank you')
 console.log ('Welcome')
+console.log ("Shashank" + "Undeela")
+console.log ("35" + "4")
+console.log (3 + 7)
+console.log ("Code" + 50)
