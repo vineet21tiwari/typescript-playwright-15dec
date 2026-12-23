@@ -1,7 +1,8 @@
 console.log ('Hello World')
 console.log ('Thank you')
 console.log ('Welcome')
-console.log ("Shashank" + "Undeela")
-console.log ("35" + "4")
-console.log (3 + 7)
-console.log ("Code" + 50)
+
+console.log(34)
+console.log(3+4)
+console.log("37" + "43")
+console.log("vineet" + " "+ "tiwari")
