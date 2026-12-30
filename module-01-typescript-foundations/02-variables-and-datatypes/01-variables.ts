@@ -6,7 +6,7 @@
 
 // let-----------> the variable can be reassigned
 export {};
-let studentName = "John" ;
+let studentName = "John" ; //type inference : typescript have control 
 let age = 25
 let city = "New York"
 console.log(studentName)
@@ -16,6 +16,7 @@ age = 30
 console.log(studentName)
 console.log(age)
 console.log(city)  
+
 
 //const ---------> the variable cannot be reassigned
 
